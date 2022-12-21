@@ -6,7 +6,7 @@
 * [**Quick start**](#Quick-start)
 * [**Authenticate to Power BI and acquire an access token**](#Authenticate-to-Power-BI-and-acquire-an-access-token)
   * [Authentication result](#Authentication-result)
-    * [Import powerbiclient.authentication](#Import-powerbiclient.authentication)
+    * [Import powerbiclient.authentication](#Import-powerbiclient\.authentication)
     * [Create instance of Authentication](#\_\_init\_\_-AuthenticationResult)
     * [Get access token](#get\_access\_token)
     * [Get authentication result](#get\_access\_token\_details)
